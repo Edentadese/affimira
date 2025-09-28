@@ -1,0 +1,10 @@
+.tiers{display:grid; gap:16px; margin-top:12px}
+@media (min-width:900px){ .tiers{grid-template-columns:repeat(3,1fr)} }
+.tier{padding:20px; border-radius:20px}
+.tier.primary{outline:2px solid var(--brand-600)}
+.price{font-size:32px; font-weight:700; text-align:center}
+.label{text-align:center; color:var(--text-mute); text-transform:uppercase; letter-spacing:.06em; font-size:.85rem}
+.features{list-style:none; padding:0; margin:12px 0; display:grid; gap:8px}
+.features li{display:flex; gap:.5rem; align-items:flex-start}
+.features li i{display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--brand-600); margin-top:.45rem}
+.tier .btn{width:100%; margin-top:14px; border-radius:999px}

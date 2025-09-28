@@ -1,0 +1,8 @@
+.hero-row{display:grid; gap:28px}
+@media (min-width:900px){ .hero-row{grid-template-columns:1.1fr .9fr} }
+.hero-text h1{font-size:2.4rem; line-height:1.15; margin:.4rem 0}
+.stores img{height:48px; margin-right:8px}
+.chips span{display:inline-block; margin:.4rem .4rem 0 0; padding:.4rem .8rem; border:1px solid #eee; border-radius:999px; font-size:.75rem; background:#fff}
+.hero-visual{position:relative}
+.hero-visual img{width:100%; max-width:420px; display:block; margin:0 auto; position:relative; z-index:2}
+.pink-glow{position:absolute; left:10%; right:10%; bottom:-10px; height:40px; border-radius:999px; background:var(--band-grad); filter:blur(20px); opacity:.5; z-index:1}

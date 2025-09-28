@@ -1,0 +1,7 @@
+.nav{position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid #eee}
+.nav-row{height:64px; display:flex; align-items:center; justify-content:space-between; gap:1rem}
+.nav-brand{font-weight:700; color:var(--brand-600); font-size:1.1rem}
+.nav-links{display:none; gap:1.25rem}
+.nav-links a{text-decoration:none; color:#333}
+.nav-links a:hover{color:var(--brand-600)}
+@media (min-width:900px){ .nav-links{display:flex} }

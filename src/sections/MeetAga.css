@@ -1,0 +1,6 @@
+h2{margin:0 0 .5rem 0}
+.list{list-style:none; padding:0; margin:1rem 0 0 0; display:grid; gap:.6rem}
+.list li{display:flex; gap:.6rem; align-items:flex-start}
+.list li i{display:inline-block; margin-top:.45rem; width:8px; height:8px; border-radius:50%; background:var(--brand-600)}
+.portrait{width:320px; overflow:hidden}
+.portrait img{display:block; width:100%; height:auto}

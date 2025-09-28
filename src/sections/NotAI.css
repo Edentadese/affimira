@@ -1,0 +1,5 @@
+.band{background: var(--band-grad); color:#fff; padding:56px 0}
+.band h3{margin:0 0 16px 0; font-size:1.6rem}
+.band-grid{display:grid; gap:12px}
+@media (min-width:900px){ .band-grid{grid-template-columns:repeat(4,1fr)} }
+.band-card{background:rgba(255,255,255,.12); padding:12px 14px; border-radius:12px}

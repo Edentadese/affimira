@@ -1,0 +1,11 @@
+.footer{background: var(--brand-500); background-image: var(--band-grad); color:#fff; margin-top:72px}
+.footer .container{padding:48px 20px}
+.footer-grid{display:grid; gap:24px}
+@media (min-width:900px){ .footer-grid{grid-template-columns:1fr 1fr 1fr} }
+.brand{font-weight:700; font-size:1.2rem}
+.f-title{font-weight:600; margin-bottom:.5rem}
+.f-links{display:flex; flex-direction:column; gap:.35rem}
+.f-links a{color:#fff; text-decoration:none; opacity:.9}
+.f-form{display:flex; gap:.5rem; flex-wrap:wrap}
+.f-form input{padding:.6rem .8rem; border-radius:999px; border:none; min-width:230px}
+.copy{text-align:center; opacity:.85; padding:16px 0; border-top:1px solid rgba(255,255,255,.25); margin-top:16px}

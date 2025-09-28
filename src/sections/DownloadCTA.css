@@ -1,0 +1,9 @@
+.dl{padding-top:0}
+.dl-box{
+  position:relative; border-radius:24px; overflow:hidden; padding:28px;
+  background: var(--band-grad); color:#fff; display:grid; gap:16px; align-items:center
+}
+@media (min-width:900px){ .dl-box{grid-template-columns:1.1fr .9fr} }
+.dl-stores img{height:50px; margin-right:8px; background:#fff; padding:4px; border-radius:10px}
+.dl-img{justify-self:end}
+.dl-img img{height:240px; object-fit:contain}
